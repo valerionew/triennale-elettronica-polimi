@@ -11,7 +11,7 @@
 - [Bearblog](https://github.com/janraasch/hugo-bearblog) theme (slightly modified)
 - HTML and Google forms to send questions and files to maintainers (through an [API written in Go](https://github.com/TIT8/go-api)) :email:
 - Dark and light mode :sun_with_face:/:last_quarter_moon_with_face:
-- High quality PDF compression directly in the browser for free [^1]
+- High quality [PDF compression](https://valerionew.github.io/triennale-elettronica-polimi/contact/#compress-your-pdf) directly in the browser for free [^1]
 - Love for electronics :heart:
 
 [^1]: Thanks to [Laurent Meyer](https://github.com/laurentmmeyer/ghostscript-pdf-compress.wasm)
